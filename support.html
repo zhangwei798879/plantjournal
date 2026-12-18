@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>植记 Plant Journal — 隐私政策、使用条款与支持</title>
+  <style>
+    :root {
+      --bg: #f8f6f0;
+      --card: #ffffff;
+      --text: #1f2b22;
+      --muted: #5a6a5e;
+      --green: #2e6f40;
+      --green-soft: #eaf3ec;
+      --terracotta: #c76d42;
+      --border: #e5e1d5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(180deg, #28663e 0%, #1d4e30 100%);
+      color: #f8f6f0;
+      padding: 28px 20px 24px;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: 0.3px;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      opacity: 0.88;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: #f8f6f0;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: #ffffff;
+      color: var(--green);
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 14px;
+    }
+    nav a {
+      color: #e2f1e6;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(226, 241, 230, 0.35);
+      padding-bottom: 2px;
+    }
+    nav a:hover { color: #ffffff; border-bottom-color: #ffffff; }
+    main {
+      padding: 24px 16px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(31, 43, 34, 0.04);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 20px;
+      color: var(--green);
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 16px;
+      color: var(--text);
+    }
+    p, li { font-size: 14.5px; color: var(--text); }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .notice {
+      background: #fdf4ef;
+      border-left: 4px solid var(--terracotta);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 14px;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-right: 6px;
+    }
+    a { color: var(--green); }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 8px 16px 36px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="top-bar">
+        <div class="brand">
+          <h1>植记 · Plant Journal</h1>
+          <p id="subtitle-zh">离线优先、无广告的植物养成日记与养护提醒</p>
+          <p id="subtitle-en" class="hidden">Calm, offline-first plant care tracker &amp; growth album</p>
+        </div>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button id="btn-zh" class="active" type="button" onclick="setLang('zh')">简体中文</button>
+          <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+      <nav>
+        <a href="#privacy" data-zh="隐私政策" data-en="Privacy Policy">隐私政策</a>
+        <a href="#terms" data-zh="使用条款" data-en="Terms of Use">使用条款</a>
+        <a href="#support" data-zh="帮助与支持" data-en="Support">帮助与支持</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ==================== CHINESE ==================== -->
+    <div id="content-zh">
+      <section id="privacy" class="card">
+        <h2>隐私政策（Privacy Policy）</h2>
+        <div class="meta">生效日期：2026-12-13 · 适用产品：植记（Plant Journal）</div>
+        <p>
+          <span class="pill">免注册</span>
+          <span class="pill">零广告</span>
+          <span class="pill">不做追踪</span>
+          <span class="pill">离线优先</span>
+        </p>
+        <p>我们深知植物照片与养护记录属于你的私人生活。<strong>植记</strong> 采用“离线优先、最小化数据”设计：免注册、免登录、无广告，不接入任何第三方广告或行为统计 SDK。</p>
+
+        <h3>1. 我们不收集的信息</h3>
+        <ul>
+          <li>不要求注册账号，不收集姓名、手机号、邮箱、地理位置、通讯录、设备广告标识符（IDFA）或硬件序列号。</li>
+          <li>不跟踪你在其他 App 或网站上的活动。</li>
+        </ul>
+
+        <h3>2. 本地存储的数据</h3>
+        <p>你在 <strong>植记</strong> 中创建的植物档案、养护计划、打卡日志与成长相册照片，默认<strong>仅保存在你设备本地的 App 沙盒中</strong>（SQLite 数据库与本地照片目录），开发者无法访问。</p>
+
+        <h3>3. 可选功能：iCloud Drive 备份与恢复（养成 Pro）</h3>
+        <p>当你主动使用「iCloud 备份与恢复」时，App 会生成数据库一致快照及照片备份，写入<strong>你本人 Apple ID 下的私有 iCloud Drive 应用容器</strong>。该数据由 Apple 托管并受你的 Apple 隐私设置保护，开发者无法读取、访问或恢复。</p>
+
+        <h3>4. 可选功能：拍照识别植物（中转服务与 Pl@ntNet）</h3>
+        <ul>
+          <li><strong>发送的数据</strong>：仅当你主动点击「拍照识别」并提交照片时，App 会向我们的中转服务（Cloudflare Workers）发送所选照片、拍摄部位标签、语言代码以及一个本地随机生成的匿名安装编号（<code>X-Device-Id</code>，不关联你的 Apple ID 或真实身份）。</li>
+          <li><strong>照片绝不留存</strong>：中转服务仅将照片实时转发至第三方植物识别服务 <strong>Pl@ntNet</strong>（<code>my-api.plantnet.org</code>）以返回候选物种，响应头标注 <code>cache-control: no-store</code>，中转服务器<strong>不保存、不缓存、不记录</strong>你的照片。</li>
+          <li><strong>匿名限流计数</strong>：为保障免费额度稳定，中转服务仅在 Cloudflare KV 中临时记录匿名整数调用次数：按月设备计数（<strong>40 天后自动过期删除</strong>）与全局每日计数（<strong>48 小时后自动过期删除</strong>），不包含任何照片或个人资料。</li>
+        </ul>
+
+        <h3>5. 购买与订阅</h3>
+        <p>「养成 Pro」的年度订阅与终身买断均通过 Apple App Store（StoreKit 2）结算，我们不接触或存储你的支付卡号与账单信息。</p>
+
+        <h3>6. 系统权限用途</h3>
+        <ul>
+          <li><strong>相机</strong>：仅用于拍摄植物照片或拍照识别。</li>
+          <li><strong>相册</strong>：仅用于挑选已有植物照片或保存导出的前后对比图。</li>
+          <li><strong>本地通知</strong>：仅用于发送你设定的养护提醒及试用期结束前 3 天的续订确认提醒。</li>
+        </ul>
+      </section>
+
+      <section id="terms" class="card">
+        <h2>使用条款（Terms of Use）</h2>
+        <div class="meta">生效日期：2026-12-13</div>
+        <div class="notice">
+          <strong>重要安全免责声明：</strong>App 内的植物识别结果（由 Pl@ntNet 提供技术支持）与养护参考仅供参考，不保证 100% 准确。<strong>严禁仅凭本 App 的识别结果判断任何植物是否可食用、可药用或对人及宠物是否有毒。</strong>
+        </div>
+        <ul>
+          <li><strong>永久免费范围</strong>：不限数量的植物档案、成长相册前后对比、全部浇水/施肥/换盆/自定义养护提醒、每月 5 次辅助识图与桌面小号小组件。</li>
+          <li><strong>养成 Pro 年度订阅</strong>：含 1 个月免费试用（仅限首次符合 Apple 资格的用户），试用结束后按 App Store 确认页价格自动续订一年；可在当前周期结束前至少 24 小时在「iOS 设置 → Apple ID → 订阅」中随时取消，支持家人共享。</li>
+          <li><strong>养成 Pro 终身买断</strong>：一次性付费永久解锁全部 Pro 功能，支持家人共享。</li>
+          <li><strong>退款与账单</strong>：所有支付与退款均由 Apple App Store 按其政策处理。取消订阅后，你的全部本地数据与免费功能照常可用。</li>
+        </ul>
+      </section>
+
+      <section id="support" class="card">
+        <h2>帮助与支持（Support）</h2>
+        <p>使用中遇到问题、恢复购买或建议反馈，请发送邮件至：<a href="mailto:zhangwei798879@gmail.com">zhangwei798879@gmail.com</a>（通常 48 小时内回复）。</p>
+        <ul>
+          <li><strong>换机如何恢复购买？</strong>使用同一 Apple ID 登录 App Store，打开「设置 → 养成 Pro → 恢复购买」。</li>
+          <li><strong>如何管理或取消订阅？</strong>打开「设置 → 养成 Pro → 管理订阅」，或在 iOS「设置 → Apple ID → 订阅」中操作。</li>
+          <li><strong>iCloud 备份提示容器不可用？</strong>请确认已在 iOS 系统设置中登录 Apple ID 并开启「植记」的 iCloud Drive 权限。</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <div id="content-en" class="hidden">
+      <section class="card">
+        <h2>Privacy Policy</h2>
+        <div class="meta">Effective Date: December 13, 2026 · App: Plant Journal (植记)</div>
+        <p>
+          <span class="pill">No Account</span>
+          <span class="pill">Zero Ads</span>
+          <span class="pill">No Tracking</span>
+          <span class="pill">Offline-First</span>
+        </p>
+        <p><strong>Plant Journal</strong> is designed around offline-first simplicity and data minimization: no account, no sign-in, no ads, and no third-party analytics or ad-tracking SDKs.</p>
+
+        <h3>1. Data We Do Not Collect</h3>
+        <ul>
+          <li>We do not require registration and do not collect your name, email address, phone number, location, contacts, IDFA, or hardware serial numbers.</li>
+          <li>We do not track you across apps or websites.</li>
+        </ul>
+
+        <h3>2. Local On-Device Storage</h3>
+        <p>Your plant profiles, care schedules, logs, and growth album photos are stored <strong>locally on your device</strong> in the app's private SQLite database and sandbox folder. The developer cannot access them.</p>
+
+        <h3>3. Optional iCloud Drive Backup &amp; Restore (Care Pro)</h3>
+        <p>When you choose to use iCloud Backup &amp; Restore, the app writes a consistent database snapshot and your plant photos directly into <strong>your own private iCloud Drive app container</strong> under your Apple ID. The developer cannot read or access your iCloud backups.</p>
+
+        <h3>4. Optional Plant Identification (Relay &amp; Pl@ntNet)</h3>
+        <ul>
+          <li><strong>What is sent</strong>: Only when you explicitly tap <em>Identify</em> does the app send your selected photo, plant-part tag, interface language, and a locally generated random anonymous installation ID (<code>X-Device-Id</code>, not linked to your Apple ID or personal identity) to our Cloudflare Worker relay.</li>
+          <li><strong>No photo retention</strong>: Our relay forwards the photo directly to <strong>Pl@ntNet</strong> (<code>my-api.plantnet.org</code>) to return Top-3 candidate species and responds with <code>cache-control: no-store</code>. Our relay <strong>never stores, caches, or logs your photos</strong>.</li>
+          <li><strong>Anonymous rate-limit counters</strong>: To keep the free tier sustainable, our relay stores only anonymous integer quota counters in Cloudflare KV: a monthly per-installation counter (<strong>automatically deleted after 40 days</strong>) and a global daily counter (<strong>automatically deleted after 48 hours</strong>). No photos or personal details are stored.</li>
+        </ul>
+
+        <h3>5. In-App Purchases &amp; Subscriptions</h3>
+        <p>Care Pro subscriptions and lifetime purchases are processed exclusively by Apple via StoreKit 2 / App Store. We never receive or store your payment details.</p>
+
+        <h3>6. System Permissions</h3>
+        <ul>
+          <li><strong>Camera</strong>: Used only to photograph plants for your album or optional identification.</li>
+          <li><strong>Photo Library</strong>: Used only to pick existing plant photos or save exported Before/After comparison images.</li>
+          <li><strong>Notifications</strong>: Used only for local care reminders you schedule and a 3-day-before-renewal reminder during a free trial.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Terms of Use</h2>
+        <div class="meta">Effective Date: December 13, 2026</div>
+        <div class="notice">
+          <strong>Important Safety Disclaimer:</strong> Plant identification results (powered by Pl@ntNet) and care notes are for reference only and are not guaranteed to be 100% accurate. <strong>Never rely on Plant Journal to determine whether a plant is edible, medicinal, or toxic to humans or pets.</strong>
+        </div>
+        <ul>
+          <li><strong>Free Forever</strong>: Unlimited plant profiles, Before/After growth albums, all watering/fertilizing/repotting/custom reminders, 5 free plant IDs per month, and the Small Home Screen widget.</li>
+          <li><strong>Care Pro Yearly</strong>: Includes a 1-month free trial for eligible new subscribers, then renews annually after the trial ends at the localized App Store price unless canceled at least 24 hours before renewal in iOS Settings &rarr; Apple ID &rarr; Subscriptions. Family Sharing included.</li>
+          <li><strong>Care Pro Lifetime</strong>: One-time non-consumable purchase unlocking Care Pro permanently with Family Sharing.</li>
+          <li><strong>Billing &amp; Refunds</strong>: Handled exclusively by Apple through the App Store. If you cancel, all local plant data and free features remain fully usable.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Support</h2>
+        <p>Questions, feedback, or help restoring purchases? Email <a href="mailto:zhangwei798879@gmail.com">zhangwei798879@gmail.com</a> — we typically reply within 48 hours.</p>
+        <ul>
+          <li><strong>Restore on a new device?</strong> Sign into the same Apple ID and open <em>Settings &rarr; Care Pro &rarr; Restore Purchases</em>.</li>
+          <li><strong>Manage or cancel subscription?</strong> Open <em>Settings &rarr; Care Pro &rarr; Manage Subscription</em> or iOS <em>Settings &rarr; Apple ID &rarr; Subscriptions</em>.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Zhang Wei · 植记 / Plant Journal · <a href="mailto:zhangwei798879@gmail.com">zhangwei798879@gmail.com</a>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      const isZh = lang === 'zh';
+      document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('subtitle-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('subtitle-en').classList.toggle('hidden', isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.querySelectorAll('nav a[data-zh]').forEach((a) => {
+        a.textContent = isZh ? a.dataset.zh : a.dataset.en;
+      });
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) {
+      setLang('en');
+    }
+  </script>
+<script>if(!location.hash)location.hash="support";</script></body>
+</html>
